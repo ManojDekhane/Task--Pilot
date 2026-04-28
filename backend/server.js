@@ -200,3 +200,7 @@ function calculateDeadline(minutes) {
 app.listen(process.env.PORT || 5000, () => {
   console.log("Server running on port 5000");
 });
+
+app.get("/", (req, res) => {
+  res.send("Backend is running 🚀");
+});
