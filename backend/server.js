@@ -204,3 +204,8 @@ app.listen(process.env.PORT || 5000, () => {
 app.get("/", (req, res) => {
   res.send("Backend is running 🚀");
 });
+
+app.post("/webhook", (req, res) => {
+  console.log(req.body);
+  res.sendStatus(200);
+});
